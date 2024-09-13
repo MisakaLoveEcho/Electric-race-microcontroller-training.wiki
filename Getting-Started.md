@@ -1,4 +1,4 @@
-# 认识stm32G474
+# 认识STM32G474
 1. Arm 32-bit Cortex-M4 内核CPU并带有FPU,主频最高170MHZ
 2. 供电电压为1.71 V to 3.6 V
 3. Clock management
