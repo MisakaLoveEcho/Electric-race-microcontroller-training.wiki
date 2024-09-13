@@ -1,25 +1,18 @@
 
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [快速了解stm32与开发环境](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/Getting-Started)
+* [stm32G474基本参数与外设介绍](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/STM32G474%E5%9F%BA%E6%9C%AC%E5%8F%82%E6%95%B0%E4%B8%8E%E5%A4%96%E8%AE%BE%E4%BB%8B%E7%BB%8D)
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ]()
+* [Ask a question]()
+* [Submit an issue]()
+* [Open a pull request]()
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [更新计划](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92)
 
 
