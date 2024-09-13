@@ -1,18 +1,25 @@
-#### 更新计划
-##### 基础
-- GPIO的使用与外部中断
-- UART的发送、接收实验
-- TIMER定时器的使用
-- ADC+TIMER+DMA的使用
-- DAC+TIMER+DMA的使用
-- 按键驱动编写
-- LCD屏幕驱动移植
-- ARM DSP库移植与使用
-- AD9833，AD9959 DDS驱动编写
-- ADS131a04 24bit高精度ADC驱动编写
-- AD5664 12bitDAC驱动编写
-##### 进阶
-- Freertos的移植与使用
-- Lvgl的移植与使用
 
-[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
+## Getting Started
+
+* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [API Reference](http://onevcat.github.io/Kingfisher/)
+
+## Migration Guide
+
+* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+
+## Communication
+
+* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
+* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
+* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+
+## Information
+
+* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+
+
