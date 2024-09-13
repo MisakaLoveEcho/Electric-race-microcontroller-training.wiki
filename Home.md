@@ -7,3 +7,5 @@ Welcome to the Electric-race-microcontroller-training wiki!
 1. 快速了解stm32与开发环境[Getting Started](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/Getting-Started)
 2. stm32G474基本参数与外设介绍[stm32G474基本参数与外设介绍](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/STM32G474%E5%9F%BA%E6%9C%AC%E5%8F%82%E6%95%B0%E4%B8%8E%E5%A4%96%E8%AE%BE%E4%BB%8B%E7%BB%8D)
 
+后续更新计划如下[更新计划](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92)
+
