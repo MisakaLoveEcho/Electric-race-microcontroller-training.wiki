@@ -63,6 +63,6 @@
     - vofa+：这是一个串口调试助手，最主要的特点是可以画曲线，对我们测量组看波形十分有用
 
 
-[回到Home](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki)
-
 下一节[stm32G474基本参数与外设介绍](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki/STM32G474%E5%9F%BA%E6%9C%AC%E5%8F%82%E6%95%B0%E4%B8%8E%E5%A4%96%E8%AE%BE%E4%BB%8B%E7%BB%8D)
+
+[回到Home](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/wiki)
