@@ -44,10 +44,10 @@
     }
     //将用户代码写在外部中断回调函数中
     void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin){
-    	if(GPIO_Pin==GPIO_Pin_0){
+    	if(GPIO_Pin==GPIO_PIN_0){
     		HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_11);//翻转指定引脚的电平
     	}
-    	else if(GPIO_Pin==GPIO_Pin_1){
+    	else if(GPIO_Pin==GPIO_PIN_1){
     		HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_12);//翻转指定引脚的电平
     	}
     }
