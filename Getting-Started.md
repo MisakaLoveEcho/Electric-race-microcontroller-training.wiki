@@ -11,7 +11,7 @@
 
 2. 命名规则：
 
-    ![image-20240913173128578](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/blob/main/%E4%BB%8E0%E5%BC%80%E5%A7%8B%E7%9A%84STM32G474.assets/image-20240913173128578.png)
+    ![image-20240913173128578](https://github.com/MisakaLoveEcho/Electric-race-microcontroller-training/blob/main/Photo/image-20240913173128578.png)
 
 3. 现在主流单片机有51单片机（**Intel 8051**架构），stm32、at32、gd32、mspm0、树莓派pico等Cortex内核单片机，esp32、hpm等risc-v内核单片机，还有ti、nxp、英飞凌、adi等公司自己搞得单片机，比较偏门；其中以ARM Cortex内核单片机为市场主流，性能、外设功能强大，资源丰富，但由于给ARM授权费，价格较高，使用RISC-V内核则不需要交授权费，相对便宜一点，但起步晚，生态远不如ARM丰富
 
